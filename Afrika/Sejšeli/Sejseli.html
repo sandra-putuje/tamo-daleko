@@ -418,44 +418,34 @@ header {
 
 <p></p><p></p>
 
-<script>
-const urlParams = new URLSearchParams(window.location.search);
-const aktivna = urlParams.get('aktivna');
-
-if (aktivna) {
-  const link = document.querySelector(
-    `a.card[data-aktivna="${aktivna}"]`
-  );
-
-  if (link) {
-    link.classList.add("aktivna");
-
-    window.addEventListener('load', () => {
-      link.scrollIntoView({
-        behavior: 'smooth',
-        block: 'center'
-      });
-    });
-  }
-}
-</script>
 
 
 <script>
-const lista = [...document.querySelectorAll('.card-grid a.card')]
+(function() {
+  const kartice = [...document.querySelectorAll('.card-grid a.card')];
 
+  const lista = kartice
     .map(kartica => {
-      return {
-        fajl: kartica.getAttribute('href'),
-        ime: kartica.textContent.trim()
-      };
+      const rawHref = (kartica.getAttribute('href') || '').trim();
+      if (!rawHref || rawHref.startsWith('#')) return null;
+
+      // Skida #hash i ?query da ostane samo putanja/fajl
+      const fajl = rawHref.split('#')[0].split('?')[0].trim();
+      if (!fajl.toLowerCase().endsWith('.html')) return null;
+
+      const naslovEl = kartica.querySelector('.card-title, h3, h2');
+      const sirovoIme = (naslovEl ? naslovEl.textContent : kartica.textContent) || '';
+      const ime = sirovoIme.replace(/\s+/g, ' ').trim();
+
+      return (fajl && ime) ? { fajl, ime } : null;
     })
-    .filter(el => el.fajl && el.ime);
+    .filter(Boolean);
 
-  localStorage.setItem('sejseliList', JSON.stringify(lista));
+  if (lista.length > 0) {
+    localStorage.setItem('sejseliList', JSON.stringify(lista));
+  }
+})();
 </script>
-
-
 
 </body>
 </html>
