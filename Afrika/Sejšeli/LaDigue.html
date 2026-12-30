@@ -76,200 +76,94 @@
 </script>
 
 <style>
-    :root {
-      --ocean-deep: #074f78;
-      --ocean-mid: #0d6efd;
-      --ocean-bright: #1982c4;
-      --sky-azure: #a9def9;
-      --sea-mist: #e4f4fc;
-      --text-color: #0b2538;
-      --link-color: #075985;
-      --header-color: #074f78;
-      --subhead-color: #0d6ca3;
-      --card-bg: rgba(255, 255, 255, 0.68);
-      --card-border: rgba(13, 108, 163, 0.25);
-    }
-
-    body {
-      min-height: 100vh;
-      margin: 0;
-      font-family: "Georgia", "Trebuchet MS", Arial, sans-serif;
-      color: var(--text-color);
-      background:
-        radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0) 42%),
-        radial-gradient(circle at 82% 22%, rgba(126, 206, 244, 0.55), rgba(126, 206, 244, 0) 48%),
-        linear-gradient(155deg, var(--sea-mist) 0%, #c8e7f8 45%, #8ecae6 100%);
-      background-attachment: fixed;
-      background-size: cover;
-
-      text-align: justify;
-      max-width: 850px;
-      margin-left: auto;
-      margin-right: auto;
-      padding: 20px 16px;
-      line-height: 1.65;
-    }
-
-    p {
-      margin-bottom: 1.35rem;
-      text-align: justify;
-    }
-
-    header {
-      padding: 28px 16px 16px;
-      text-align: center;
-      margin-bottom: 1.5rem;
-    }
-
-    body, p, span {
-      font-weight: 400 !important;
-    }
-
-    strong {
-      font-weight: 700 !important;
-    }
-
-    h1 {
-      color: var(--header-color);
-      font-size: 2.4rem;
-      margin-bottom: 0.2em;
-      font-weight: 700;
-      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
-    }
-
-    h2 {
-      margin-top: 2.2rem;
-      margin-bottom: 1rem;
-      color: var(--header-color);
-      font-size: 1.6rem;
-      border-bottom: 1px solid rgba(7, 79, 120, 0.25);
-      padding-bottom: 0.35rem;
-    }
-
-    h3 {
-      margin-top: 1.6rem;
-      margin-bottom: 0.7rem;
-      color: var(--subhead-color);
-      font-size: 1.25rem;
-    }
-
-    img {
-      display: block;
-      width: 100%;
-      max-width: 100%;
-      height: auto;
-      max-height: 90vh;
-      object-fit: contain;
-      margin: 1.5rem auto 0.5rem;
-      border-radius: 8px;
-      box-shadow: 0 4px 14px rgba(7, 79, 120, 0.18);
-    }
-
-    figcaption {
-      font-style: italic;
-      font-size: 0.9rem;
-      color: #274c66;
-      text-align: center;
-      margin-bottom: 1.5rem;
-    }
-
-    hr {
-      border: none;
-      border-top: 2px solid rgba(7, 79, 120, 0.28);
-      margin: 2.2rem 0;
-    }
-
-    .back-button {
-      display: inline-block;
-      background: linear-gradient(135deg, #075985 0%, #1d8ac4 100%);
-      color: #ffffff !important;
-      padding: 0.7rem 1.4rem;
-      border-radius: 20px;
-      text-decoration: none;
-      font-family: 'Georgia', serif;
-      font-size: 1em;
-      outline: none;
-      border: none;
-      font-weight: bold !important;
-      margin-top: 1.5rem;
-      transition: transform 0.2s ease, background 0.3s ease;
-      cursor: pointer;
-      box-shadow: 0 3px 10px rgba(7, 79, 120, 0.24);
-    }
-
-    .back-button:hover {
-      background: linear-gradient(135deg, #054466 0%, #1273a8 100%);
-      transform: translateY(-1px);
-    }
-
-    @media (max-width: 600px) {
-      h1 {
-        font-size: 1.9rem;
-      }
-
-      h2 {
-        font-size: 1.35rem;
-      }
-
-      .gallery {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    #newsletter {
-      margin-top: 40px;
-      padding-top: 20px;
-      border-top: 1px solid rgba(7, 79, 120, 0.25);
-    }
-
-    #newsletter h2 {
-      color: var(--header-color);
-      margin-bottom: 0.5rem;
-    }
-
-    #newsletter p {
-      margin-bottom: 1rem;
-    }
-
-    #newsletter input[type="email"] {
-      width: 100%;
-      padding: 0.5rem;
-      font-size: 1rem;
-      border: 1px solid #7ab8d9;
-      border-radius: 5px;
-      box-sizing: border-box;
-      margin-bottom: 1rem;
-    }
-
-    #newsletter button {
-      padding: 0.6rem 1.2rem;
-      background-color: #075985;
-      color: white;
-      border: none;
-      border-radius: 5px;
-      cursor: pointer;
-      font-size: 1rem;
-    }
-
-    #newsletter button:hover {
-      background-color: #054466;
-    }
-
-    #message {
-      margin-top: 0.5rem;
-      font-style: italic;
-      color: #075985;
-    }
-
-    #custom-substack-embed {
-      min-height: 140px;
-      position: relative;
-    }
-
-    html, body {
-      scroll-behavior: auto !important;
-    }
-	.contents {
+:root {
+  --ocean-deep: #074f78;
+  --ocean-mid: #0d6efd;
+  --ocean-bright: #1982c4;
+  --sky-azure: #a9def9;
+  --sea-mist: #e4f4fc;
+  --text-color: #0b2538;
+  --link-color: #075985;
+  --header-color: #074f78;
+  --subhead-color: #0d6ca3;
+  --card-bg: rgba(255, 255, 255, 0.68);
+  --card-border: rgba(13, 108, 163, 0.25);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: auto !important; }
+body {
+  min-height: 100vh;
+  margin: 0 auto;
+  max-width: 850px;
+  padding: 20px 16px;
+  font-family: Georgia, "Trebuchet MS", Arial, sans-serif;
+  color: var(--text-color);
+  background:
+    radial-gradient(circle at 20% 10%, rgba(255,255,255,.8), transparent 42%),
+    radial-gradient(circle at 82% 22%, rgba(126,206,244,.55), transparent 48%),
+    linear-gradient(155deg, var(--sea-mist) 0%, #c8e7f8 45%, #8ecae6 100%);
+  background-attachment: fixed;
+  line-height: 1.65;
+  text-align: justify;
+}
+p { margin: 0 0 1.35rem; text-align: justify; }
+header { padding: 28px 16px 16px; text-align: center; margin-bottom: 1.5rem; }
+h1 {
+  color: var(--header-color);
+  font-size: 2.4rem;
+  margin-bottom: .2em;
+  font-weight: 700;
+  text-shadow: 0 1px 0 rgba(255,255,255,.85);
+}
+h2 {
+  margin: 2.2rem 0 1rem;
+  color: var(--header-color);
+  font-size: 1.6rem;
+  border-bottom: 1px solid rgba(7,79,120,.25);
+  padding-bottom: .35rem;
+}
+h3 {
+  margin: 1.6rem 0 .7rem;
+  color: var(--subhead-color);
+  font-size: 1.25rem;
+}
+img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: 90vh;
+  object-fit: contain;
+  margin: 1.5rem auto .5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(7,79,120,.18);
+  cursor: zoom-in;
+}
+figcaption {
+  font-style: italic;
+  font-size: .9rem;
+  color: #274c66;
+  text-align: center;
+  margin: 0 0 1.5rem;
+}
+hr { border: 0; border-top: 2px solid rgba(7,79,120,.28); margin: 2.2rem 0; }
+.back-button {
+  display: inline-block;
+  background: linear-gradient(135deg,#075985 0%,#1d8ac4 100%);
+  color: #fff !important;
+  padding: .7rem 1.4rem;
+  border-radius: 20px;
+  text-decoration: none;
+  font-family: Georgia,serif;
+  font-size: 1em;
+  border: 0;
+  font-weight: bold;
+  margin-top: 1.5rem;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(7,79,120,.24);
+}
+.back-button:hover { background: linear-gradient(135deg,#054466 0%,#1273a8 100%); }
+.contents {
   background: var(--card-bg);
   border: 1px solid var(--card-border);
   border-radius: 12px;
@@ -290,14 +184,46 @@
   border: 1px solid var(--card-border);
   margin: 50px 0;
 }
-  </style>
+#disqus_thread { margin-top: 40px; }
+#lightbox {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgba(0,0,0,.92);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+#lightbox img {
+  max-width: 95vw;
+  max-height: 92vh;
+  width: auto;
+  margin: 0;
+  object-fit: contain;
+  cursor: zoom-out;
+  box-shadow: none;
+}
+#lightbox-close {
+  position: absolute;
+  top: 12px;
+  right: 22px;
+  color: white;
+  font: 36px Arial,sans-serif;
+  cursor: pointer;
+}
+@media (max-width:600px) {
+  h1 { font-size: 1.9rem; }
+  h2 { font-size: 1.35rem; }
+  body { padding: 14px 12px; }
+}
+</style>
 </head>
 <body>
 
 <header>
   <h1>Rajski Sejšeli</h1>
 </header>
-
 
 <button class="back-button" onclick="vratiNaSejsele()">
   ← Nazad na Sejšele
@@ -319,90 +245,64 @@
 
 <p>Sada samo <strong>15 minuta trajektom Rigoletom</strong> sa <strong>Praslina</strong> do ostrva <strong>La Digue</strong>. Maja mi je dala žvaku protiv muke da opet ne zaspem od tablete. Anestezirala mi je cela usta, ali muke nije bilo.</p>
 
-<p>A <strong>La Digue</strong>. Kakva je to lepota. 
-Ostrvo je 5 km dugo, 3 km široko i svi voze <strong>biciklove</strong>, osim par otvorenih kamiončića koji prevoze ljude i kofere. 
-Kao da smo u prašumi, zelenilo buja, more plavo, bistro, pesak beo, svuda palme. Deca, omladina na biciklovima. 
-Srela sam i <strong>veliku kornjaču</strong> pored puta. Ima neki baš dobar vajb La Digue. 
-Jedino ima dosta uspona na kojima smo silazili sa bicikla i gurali, pa razmislite o <strong>električnom biciklu</strong>, pogotovo ako ste došli na jednodnevni izlet. 
-Nisu to neki usponi, ali dovoljno da je za bicikl otežano.</p>
+<p>A <strong>La Digue</strong>. Kakva je to lepota. Ostrvo je <strong>5 km dugo, 3 km široko</strong> i svi voze <strong>biciklove</strong>, osim par otvorenih kamiončića koji prevoze ljude i kofere. Kao da smo u prašumi, zelenilo buja, more plavo, bistro, pesak beo, svuda palme. Deca, omladina na biciklovima. Srela sam i <strong>veliku kornjaču</strong> pored puta. Ima neki baš dobar vajb La Digue. Jedino ima dosta <strong>uspona</strong> na kojima smo silazili sa bicikla i gurali, pa razmislite o <strong>električnom biciklu</strong>, pogotovo ako ste došli na jednodnevni izlet. Nisu to neki usponi, ali dovoljno da je za bicikl otežano.</p>
 
- <p><img src="Sejseli_files/bicikli.jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
+<p><img src="Sejseli_files/bicikli.jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
 <figcaption>Vožnja bicikla na ostrvu La Digue.</figcaption>
 
- <p><img src="Sejseli_files/kornjaca.jpg" alt="La Digue, Kornjača" loading="lazy"></p>
- 
+<p><img src="Sejseli_files/kornjaca.jpg" alt="La Digue, Kornjača" loading="lazy"></p>
 
-<p>Smešteni smo u <strong>Coral Apartments</strong>. Jako su nam lepi bungalovi u zelenilu, sobe prostrane, sa ukusom sređene. A doručak gozba. U dva jajeta možemo da stavimo i sir i povrće. Dobili smo i parče pečene slanine i prilog od krompira i ribe. Jednu palačinku i džem od kokosa. Voće, naravno. Kako smo se mi obradovali doručku posle onoga na Praslinu.</p>
+<p>Smešteni smo u <strong>Coral Apartments</strong>. Jako su nam lepi bungalovi u zelenilu, sobe prostrane, sa ukusom sređene. A <strong>doručak gozba</strong>. U dva jajeta možemo da stavimo i sir i povrće. Dobili smo i parče pečene slanine i prilog od krompira i ribe. Jednu palačinku i džem od kokosa. Voće, naravno. Kako smo se mi obradovali doručku posle onoga na Praslinu.</p>
 
-
- <p><img src="Sejseli_files/7202LaDigueSejseli (35).jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
-<figcaption>Gozba u Coral appartments.</figcaption> 
-
-
+<p><img src="Sejseli_files/7202LaDigueSejseli (35).jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
+<figcaption>Gozba u Coral appartments.</figcaption>
 
 <h3 id="krompir">Krompir plaža (Anse Patates), moj favorit</h3>
 
-
-
-<p>Prvo smo otišle do <strong>Krompir plaže (Anse Patates)</strong>. Meni je prelepa i omiljena. Tu sam u talasu videla <strong>ražu</strong>. Nažalost, veliki su talasi pa nema plivanja, samo smo sele u plićak, a oni su nas zapljuskivali. Kasnije smo otkrile foru da dođemo do stenja, tu se talasi razbijaju pa možemo da se kupamo.</p>
+<p>Prvo smo otišle do <strong>Krompir plaže (Anse Patates)</strong>. Meni je prelepa i omiljena. Tu sam u talasu videla <strong>ražu</strong>. Nažalost, <strong>veliki su talasi pa nema plivanja</strong>, samo smo sele u plićak, a oni su nas zapljuskivali. Kasnije smo otkrile foru da dođemo do <strong>stenja</strong>, tu se talasi razbijaju pa možemo da se kupamo.</p>
 
 <p><img src="Sejseli_files/7202LaDigueSejseli (89).jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
 <figcaption>Krompir plaža (Anse Patates)</figcaption>
 
 <p><img src="Sejseli_files/7202LaDigueSejseli (61).jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
-
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (59).jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
-
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (58a).jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
-
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (58).jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
-
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (57).jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
-
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (56).jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (34).jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (62).jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
 
 <figcaption>50 nijansi plave</figcaption>
 
-
-
-<p>Prošla sam ceo put biciklom na severu. Na jednoj plaži su bili mladenci, imali su foto-sešn.</p>
+<p>Prošla sam ceo put biciklom na severu. Na jednoj plaži su bili <strong>mladenci</strong>, imali su foto-sešn.</p>
 
 <p><img src="Sejseli_files/vencanje.jpg" alt="La Digue, venčanje" loading="lazy"></p>
 
-<p>Za zalazak sunca smo se počastili u jednom lepom restoranu večerom. Bila je oko 20 evra, na samoj plaži, noge u pesku sa pogledom na zalazak sunca. Jela sam <strong>pohovane rakove</strong> i pomfrit i pila <strong>sok od manga</strong>, uporno, iako je lepši od marakuje. Bio je doživljaj, ugodile smo sebi.</p>
+<p>Za <strong>zalazak sunca</strong> smo se počastili u jednom lepom restoranu večerom. Bila je oko <strong>20 evra</strong>, na samoj plaži, noge u pesku sa pogledom na zalazak sunca. Jela sam <strong>pohovane rakove</strong> i pomfrit i pila <strong>sok od manga</strong>, uporno, iako je lepši od marakuje. Bio je doživljaj, ugodile smo sebi.</p>
 
 <p><img src="Sejseli_files/LaDigueZalazak.jpg" alt="La Digue, zalazak sunca" loading="lazy"></p>
 
 <h3 id="najlepsa">6. dan, Anse Source d'Argent, najlepša plaža na svetu</h3>
 
-
-
 <p>Ovo je poseban dan. Obići ćemo najlepšu plažu na svetu <strong>Anse Source d'Argent</strong>.</p>
 
 <p>Iako do svake plaže pristup treba da je besplatan, jedino se ovde plaća jer prolazite kroz imanje <strong>L'Union Estate</strong> pa u stvari plaćate ulazak u njega. Pristup plaži preko mora je besplatan.</p>
 
-<p>Na imanju može da se degustira i njihov čuveni rum <strong>Takamaka</strong> (beli, obojeni, sa ananasom ili kokosom). Ima onih velikih kornjača, zarobljenih iza zidića.</p>
+<p>Na imanju može da se degustira i njihov čuveni rum <strong>Takamaka</strong> (beli, obojeni, sa ananasom ili kokosom). Ima onih <strong>velikih kornjača</strong>, zarobljenih iza zidića.</p>
 
-<p>Ovde je pao kokos sa palme, a samo par sekundi pre toga je tuda prošla naša najmlađa i najslađa saputnica. Nije šala. <strong>Najveća je opasnost da stradate od kokosa.</strong></p>
+<p>Ovde je pao <strong>kokos sa palme</strong>, a samo par sekundi pre toga je tuda prošla naša najmlađa i najslađa saputnica. Nije šala. <strong>Najveća je opasnost da stradate od kokosa.</strong></p>
 
-<p>Mi smo išli da se vozamo <strong>providnim kajacima</strong>. Prvo nas je vukao čamac i mogli smo da se divimo svim tim granitnim stenama s vode. Vodič nam je pokazivao stene: <strong>ajkulu koja izranja</strong>, <strong>stene koje se ljube</strong>, stare <strong>200 miliona godina</strong>, stene <strong>coco de mer</strong>, slonče, kornjaču.</p>
-
+<p>Mi smo išli da se vozamo <strong>providnim kajacima</strong>. Prvo nas je vukao čamac i mogli smo da se divimo svim tim <strong>granitnim stenama</strong> s vode. 
+Vodič nam je pokazivao stene: <strong>ajkulu koja izranja</strong>, <strong>stene koje se ljube</strong>, stare <strong>750 miliona godina</strong>, stene <strong>coco de mer</strong>, slonče, kornjaču.</p>
+<p>Postoji legenda da ko se poljubi kod stena koje se ljube, ostaće zauvek zaljubljen.</p>
 <p>Posle smo veslali i sami ko je želeo.</p>
 
 <p><img src="Sejseli_files/7202LaDigueSejseli (36a).jpg" alt="La Digue, Anse Patates" loading="lazy"></p>
 
 <p>Mi smo bili srećnici pa su nas vozili i do plaže gde je sniman <strong>Robinzon Kruso</strong>. Ima više uvala i jako su lepi putići između (u stenju, zelenilu...).</p>
 
-<p>Voda jeste plitka i nema plivanja, ali se može leći i plutati. Videli smo i ogromne žute ribe u plićaku.</p>
+<p>Voda jeste <strong>plitka i nema plivanja</strong>, ali se može leći i plutati. Videli smo i <strong>ogromne žute ribe</strong> u plićaku.</p>
 
 <p>Nisam mnogo očekivala jer kruže priče da je precenjena i možda sam baš zato bila oduševljena. Meni je prelepa. Bio je lep dan, videli smo je u njenom punom sjaju. Lako smo došli do nje, ustali ujutru i došli biciklovima za par minuta (obično se nekome destinacija ne svidi ako se namuči do nje kao npr. jednodnevni izlet, pa ono, kao i nije bila vredna tolikog truda).</p>
 
@@ -410,194 +310,128 @@ Nisu to neki usponi, ali dovoljno da je za bicikl otežano.</p>
 <figcaption>Najlepša plaža, Anse Source d'Argent, ulazak kroz nacionalni park</figcaption>
 
 <p><img src="Sejseli_files/d-argent.jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (38).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
 <figcaption>Stene koje se ljube i stene coco de mer, Anse Source d'Argent</figcaption>
 
 <p><img src="Sejseli_files/7202LaDigueSejseli (39).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/kornjaca-stena.jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <figcaption>Stena kornjača, Anse Source d'Argent</figcaption>
 
 <p><img src="Sejseli_files/d-argent (3).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
 <figcaption>Stena krajnje desno, ajkula koja izranja, Anse Source d'Argent</figcaption>
 
 <p><img src="Sejseli_files/7202LaDigueSejseli (40).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (41).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (42).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (43).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (44).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (45).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (46).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (47).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (48).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (49).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (50).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 
 <p>Imali smo zajednički ručak u restoranu. Naravno, opet riba. <strong>Job fish</strong>. Meni se dopala i <strong>salata od zelene papaje</strong>. Sočna je, nije suva kao kupus i šargarepa. Varivo od sočiva, nudle sa povrćem... Ali svi smo se oduševili desertom. <strong>Sladoled od vanile i toplo slatko od kokosa.</strong> Baš je bilo odlično.</p>
 
-
-
 <h3 id="avantura">Grand Anse, Petite Anse i Anse Cocos: avantura kroz stenje</h3>
 
-<p>Posle podne smo otišle na plažu <strong>Grand Anse</strong>. Kao što vidite, svaka plaža u nazivu ima <em>Anse</em>, a to znači uvala.</p>
+<p>Posle podne smo otišle na plažu <strong>Grand Anse</strong>. Kao što vidite, svaka plaža u nazivu ima <strong>Anse</strong>, a to znači <strong>uvala</strong>.</p>
 
 <p><img src="Sejseli_files/7202LaDigueSejseli (52).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (53).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7202LaDigueSejseli (54).jpg" alt="La Digue, Anse Source d'Argent" loading="lazy"></p>
 
-<p><strong>Grand Anse</strong> nas je oduševila plavom bojom mora. Talase smo izbegle kod stena i lepo se okupale. Al' ne da đavo mira. Ima još dve plaže. Mladi su išli i rekli da ne treba dugo, ali je toliko zahtevno da su imali osećaj da su se penjali ceo dan. I nisu baš sigurni da je za nas. Sunce zalazi za sat i po. Meni na telefonu baš i nema dovoljno baterije da kasnije upalim baterijsku lampu, ali kad je Ivanka krenula, ja sam joj se pridružila. Ma šta je to za nas, kaže ona. Ako njima treba 20 minuta, nama je dovoljno 10. Možda njoj bez mene kao tereta.</p>
+<p><strong>Grand Anse</strong> nas je oduševila plavom bojom mora. Talase smo izbegle kod stena i lepo se okupale. Al' ne da đavo mira. Ima još dve plaže. Mladi su išli i rekli da ne treba dugo, ali je <strong>toliko zahtevno</strong> da su imali osećaj da su se penjali ceo dan. I nisu baš sigurni da je za nas. Sunce zalazi za sat i po. Meni na telefonu baš i nema dovoljno baterije da kasnije upalim baterijsku lampu, ali kad je Ivanka krenula, ja sam joj se pridružila. Ma šta je to za nas, kaže ona. Ako njima treba 20 minuta, nama je dovoljno 10. Možda njoj bez mene kao tereta.</p>
 
-<p>Uglavnom, krenemo mi ka <strong>Petite Anse</strong>. Četvoronoške uzbrdo po stenju. U kupaćem sam jer se znojim da mi se marama ne lepi za noge i da me ne spotiče. Pri tom sam i u <strong>papučama</strong>. Ivanka me posle pohvalila: „Mislim da još niko ovo nije prešao u papučama.“ Ostali turisti imaju top opremu za hajking. Posle spuštanje niz stene. Plaža je ista kao Grand Anse, ali manja, što joj daje šmek. Ima kao male kabine od palminog lišća da posluže umesto suncobrana. Okupale smo se i idemo dalje ka <strong>Anse Cocos</strong>. Preko nekih debala u vodi. Krabe nam prelaze put. </p>
+<p>Uglavnom, krenemo mi ka <strong>Petite Anse</strong>. Četvoronoške uzbrdo po stenju. U kupaćem sam jer se znojim da mi se marama ne lepi za noge i da me ne spotiče. Pri tom sam i u <strong>papučama</strong>. Ivanka me posle pohvalila: „Mislim da još niko ovo nije prešao u papučama.” Ostali turisti imaju top opremu za hajking. Posle spuštanje niz stene. Plaža je ista kao Grand Anse, ali manja, što joj daje šmek. Ima kao male kabine od palminog lišća da posluže umesto suncobrana. Okupale smo se i idemo dalje ka <strong>Anse Cocos</strong>. Preko nekih debala u vodi. <strong>Krabe</strong> nam prelaze put.</p>
 
 <p><img src="Sejseli_files/setnja.jpg" alt="La Digue, Petite Anse" loading="lazy"></p>
-
 <p><img src="Sejseli_files/setnja2.jpg" alt="La Digue, Anse Coco" loading="lazy"></p>
-
 <p><img src="Sejseli_files/7205ZivuljkeSejseli (86).jpg" alt="La Digue, Petite Anse, kraba" loading="lazy"></p>
-
 <p><img src="Sejseli_files/AnsePetit.jpg" alt="La Digue, Petite Anse" loading="lazy"></p>
-
 <figcaption>Petite Anse</figcaption>
 
-<p>Opet penjanje po stenju i spuštanje četvoronoške, dobro, oni spretniji idu na dve noge. Ovo je duplo duži put nego na Petite Anse. Oko 20 minuta. Stižemo u preslatku uvalu <strong>Cocos Anse</strong>. To je baš uvala, ima basen. Nigde nikog. Same smo na plaži i uživamo. I tu smo se okupale, naravno. U povratku kreće <strong>trka sa vremenom</strong> jer sunce već zalazi. Na Petite Anse nema nikoga pa ne možemo da odolimo da se opet ne okupamo. Stižemo i do Grand Anse. Sada ni tu nema više nikoga pa se kupamo. Sunce je zašlo, ali je još svetlo. Javljamo curama da smo ok, sedamo na bajseve i vozimo se posred ostrva. Bojala sam se mraka, ali imaju dovoljno često bandere. <em>Blue hour</em> je pa je nebo onako lepo plavo, nije još crno. Međutim, gledam u Ivanku, a ona preleće preko jarka i pada na stenu. Oduzela sam se. Srećom, dobro je, osim oguljenog kolena. Čula je čudan zvuk kod lanca, sagnula se u toku vožnje da pogleda i preletela jarak. Stigosmo do našeg i jedinog gradića koji je bio živahan i nekako nas dve heroine stigosmo do smeštaja.</p>
-
+<p>Opet penjanje po stenju i spuštanje četvoronoške, dobro, oni spretniji idu na dve noge. Ovo je <strong>duplo duži put</strong> nego na Petite Anse. Oko 20 minuta. Stižemo u preslatku uvalu <strong>Cocos Anse</strong>. To je baš uvala, ima basen. Nigde nikog. Same smo na plaži i uživamo. I tu smo se okupale, naravno. U povratku kreće <strong>trka sa vremenom</strong> jer sunce već zalazi. Na Petite Anse nema nikoga pa ne možemo da odolimo da se opet ne okupamo. Stižemo i do Grand Anse. Sada ni tu nema više nikoga pa se kupamo. Sunce je zašlo, ali je još svetlo. Javljamo curama da smo ok, sedamo na bajseve i vozimo se posred ostrva. Bojala sam se mraka, ali imaju dovoljno često bandere. <strong>Blue hour</strong> je pa je nebo onako lepo plavo, nije još crno. Međutim, gledam u Ivanku, a ona <strong>preleće preko jarka i pada na stenu</strong>. Oduzela sam se. Srećom, dobro je, osim oguljenog kolena. Čula je čudan zvuk kod lanca, sagnula se u toku vožnje da pogleda i preletela jarak. Stigosmo do našeg i jedinog gradića koji je bio živahan i nekako nas dve heroine stigosmo do smeštaja.</p>
 
 <h3 id="poslednje-jutro">Poslednje jutro na La Digue i oproštaj od ostrva</h3>
-
 
 <p>Ustale smo rano i, ne da mi đavo mira, pre doručka bih se još provozala. Ugledam jednog malog đaka u uniformi, ide u školu na biciklu. I ja za njim. Odveo me do škole gde su učiteljice dočekivale đake, a <strong>reka biciklova</strong> se slivala u školu. Devojčice u lepim haljinicama, svečanim, a dečaci u košuljama i bermudama. Svi isti, to su im uniforme. Posebno me raduje da neko mesto vidim kako se budi, tek se otvaraju prodavnice, a ako uhvatim i đake koji idu u školu, to mi je premija. Baš sam bila srećna.</p>
 
 <p><img src="Sejseli_files/7202LaDigueSejseli (55).jpg" alt="La Digue, đaci na biciklovima" loading="lazy"></p>
 
-<p>Posle doručka odlazak na moju omiljenu <strong>Krompir plažu</strong> i uživancija. Prelepa je. Mala, ima one horizontalne palme, lepe stene. Još me počastila da nikog još nije bilo. Uživancija. Tu sam snimila i video: „Bliži mi se odmor kraju, u firmi me već čekaju.“</p>
+<p>Posle doručka odlazak na moju omiljenu <strong>Krompir plažu</strong> i uživancija. Prelepa je. Mala, ima one horizontalne palme, lepe stene. Još me počastila da nikog još nije bilo. Uživancija. Tu sam snimila i video: „Bliži mi se odmor kraju, u firmi me već čekaju.”</p>
 
 <p>Interesantno da ima <strong>ležećih policajaca</strong> na La Digue iako su samo bicikli.</p>
-
-<p>     </p>
-<p>     </p>
 
 <!-- Sledeća priča (automatski) -->
 <script src="sejseli-sledeca.js"></script>
 
-<p>     </p>
-<p>     </p>
-
-
-
 <button class="back-button" onclick="vratiNaSejsele()">
   ← Nazad na Sejšele
 </button>
-<p>     </p>
-<p>     </p>
+
 
 <footer>
-  <div id="disqus_thread" style="margin-top: 40px;"></div>
+  <div id="disqus_thread"></div>
 </footer>
 
 <div id="custom-substack-embed"></div>
 
-<script>
-  // Lightbox logika
-  document.querySelectorAll('article img').forEach(image => {
-    image.onclick = () => {
-      document.getElementById('lightbox').style.display = 'flex';
-      document.getElementById('lightbox-img').src = image.getAttribute('src');
-    }
-  });
+<div id="lightbox" aria-label="Uvećana fotografija">
+  <span id="lightbox-close" aria-label="Zatvori">&times;</span>
+  <img id="lightbox-img" src="" alt="Uvećana fotografija" />
+</div>
 
-  // Disqus komentari
-  var disqus_config = function () {
-    this.page.url = window.location.href;
-    this.page.identifier = window.location.pathname;
-  };
-  (function() {
-    var d = document, s = d.createElement('script');
-    s.src = 'https://sandra-putuje.disqus.com/embed.js';
-    s.setAttribute('data-timestamp', +new Date());
-    (d.head || d.body).appendChild(s);
-  })();
-</script>
-
-<script>
-const urlParams = new URLSearchParams(window.location.search);
-const aktivna = urlParams.get('aktivna');
-
-if (aktivna) {
-  const link = document.querySelector(
-    `a.card[data-aktivna="${aktivna}"]`
-  );
-
-  if (link) {
-    link.classList.add("aktivna");
-
-    window.addEventListener('load', () => {
-      link.scrollIntoView({
-        behavior: 'smooth',
-        block: 'center'
-      });
-    });
-  }
-}
-</script>
-
-<section class="newsletter" style="text-align: center; padding: 40px 20px; background: var(--card-bg); border-radius: 10px; border: 1px solid var(--card-border); margin: 50px 0;">
-  <hr style="border: 0; border-top: 1px solid #ccc; margin-bottom: 30px;">
-  <h2 style="margin-top: 0; color: var(--header-color); border: none;">Ne propustite sledeću avanturu!</h2>
-  <p>Pridružite se zajednici putnika i nove priče će vam stizati direktno u inbox.</p>
-
-  <a href="https://sandra-putuje.substack.com/subscribe"
-     target="_blank"
-     style="display: inline-block; background-color: #0e859c; color: white; padding: 15px 35px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 1.1rem; box-shadow: 0 4px 15px rgba(11, 110, 138, 0.2); transition: transform 0.3s ease;">
-    Prijavi se na newsletter
-  </a>
-
-  <p style="font-size: 0.85rem; margin-top: 20px; color: #355c68; font-style: italic;">
-    *Besplatna prijava putem Substack platforme.
-  </p>
-</section>
 <script>
 function vratiNaSejsele() {
   const params = new URLSearchParams(window.location.search);
-  const aktivna = params.get('aktivna') || 'la-digue';
-
-  window.location.href = 'Sejseli.html?aktivna=' +
-    encodeURIComponent(aktivna);
+  const aktivna = params.get('aktivna') || 'praslin';
+  window.location.href = 'Sejseli.html?aktivna=' + encodeURIComponent(aktivna);
 }
-</script>
-<script>
-window.addEventListener('load', function() {
-  const params = new URLSearchParams(window.location.search);
-  const deo = params.get('deo');
 
-  if (deo) {
-    const cilj = document.getElementById(deo);
-
-    if (cilj) {
-      setTimeout(function() {
-        cilj.scrollIntoView({
-          behavior: 'smooth',
-          block: 'start'
-        });
-      }, 200);
-    }
-  }
+// Lightbox za sve fotografije na stranici
+document.querySelectorAll('body > section img, body > p img').forEach(image => {
+  image.addEventListener('click', () => {
+    document.getElementById('lightbox-img').src = image.src;
+    document.getElementById('lightbox').style.display = 'flex';
+  });
 });
+document.getElementById('lightbox-close').addEventListener('click', () => {
+  document.getElementById('lightbox').style.display = 'none';
+});
+document.getElementById('lightbox').addEventListener('click', event => {
+  if (event.target.id === 'lightbox') event.currentTarget.style.display = 'none';
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') document.getElementById('lightbox').style.display = 'none';
+});
+
+// Disqus komentari
+var disqus_config = function () {
+  this.page.url = window.location.href;
+  this.page.identifier = window.location.pathname;
+};
+(function() {
+  var d = document, s = d.createElement('script');
+  s.src = 'https://sandra-putuje.disqus.com/embed.js';
+  s.setAttribute('data-timestamp', +new Date());
+  (d.head || d.body).appendChild(s);
+})();
 </script>
+
+<section class="newsletter">
+  <hr style="border:0; border-top:1px solid #ccc; margin-bottom:30px;">
+  <h2 style="margin-top:0; color:var(--header-color); border:none;">Ne propustite sledeću avanturu!</h2>
+  <p>Pridružite se zajednici putnika i nove priče će vam stizati direktno u inbox.</p>
+  <a href="https://sandra-putuje.substack.com/subscribe" target="_blank" rel="noopener"
+     style="display:inline-block; background-color:#0e859c; color:white; padding:15px 35px; border-radius:30px; text-decoration:none; font-weight:bold; font-size:1.1rem; box-shadow:0 4px 15px rgba(11,110,138,.2);">
+    Prijavi se na newsletter
+  </a>
+  <p style="font-size:.85rem; margin-top:20px; color:#355c68; font-style:italic;">
+    *Besplatna prijava putem Substack platforme.
+  </p>
+</section>
 
 </body>
 </html>
